@@ -1,6 +1,6 @@
 {
   "name": "@opengsd/gsd-pi",
-  "version": "1.23.0",
+  "version": "1.23.0-local2",
   "description": "GSD Pi local-first coding agent",
   "license": "MIT",
   "repository": {
